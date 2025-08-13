@@ -4,8 +4,8 @@
 
 # Graph Neural Network
 
-Environment Variables Table
-## 1. Dataset Settings
+## Environment Variables Table
+### 1. Dataset Settings
 
 | Variable Name   | Description                                                                                             | Suggested Default |
 |----------------|---------------------------------------------------------------------------------------------------------|-------------------|
@@ -14,7 +14,7 @@ Environment Variables Table
 | `BATCH_SIZE`   | Batch size for the dataloader.                                                                          | `4`               |
 | `NUM_WORKERS`  | Number of CPU workers for the dataloader.                                                               | `2`               |
 
-## 2. Model & Group Settings
+### 2. Model & Group Settings
 
 | Variable Name     | Description                                                                                           | Suggested Default |
 |------------------|-------------------------------------------------------------------------------------------------------|-------------------|
@@ -24,13 +24,13 @@ Environment Variables Table
 | `GAT_HEADS`      | Number of attention heads for GAT (Graph Attention Network).                                          | `8`               |
 | `DROPOUT`        | Dropout rate.                                                                                          | `0.0`             |
 
-## 3. Logs & Saving
+### 3. Logs & Saving
 
 | Variable Name | Description                                                                                             | Suggested Default |
 |---------------|---------------------------------------------------------------------------------------------------------|-------------------|
 | `LOG_NAME`    | Name prefix for this specific run in Tensorboard and results folders.                                   | `MLP512_16_3Layers_L1_R45_200EpochES_Lambda200.00_LR0.0005` |
 
-## 4. Loss Function & Optimizer
+### 4. Loss Function & Optimizer
 
 | Variable Name     | Description                                                                                          | Suggested Default |
 |------------------|------------------------------------------------------------------------------------------------------|-------------------|
@@ -38,7 +38,7 @@ Environment Variables Table
 | `DISTANCE_TYPE`  | The distance metric used for the loss function.                                                      | `MSE`             |
 | `LAMBDA`         | Fixed lambda value. Used when lambda scheduler is disabled.                                          | `200.0`           |
 
-## 5. Trainer Settings
+### 5. Trainer Settings
 
 | Variable Name               | Description                                                                                 | Suggested Default |
 |----------------------------|---------------------------------------------------------------------------------------------|-------------------|
@@ -46,7 +46,7 @@ Environment Variables Table
 | `LOG_EVERY_N_STEPS`        | How often to log metrics every N steps.                                                     | `50`              |
 | `PROGRESS_BAR_REFRESH_RATE`| Refresh rate for the progress bar.                                                          | `50`              |
 
-## 6. Lambda Scheduling (Conditional)
+### 6. Lambda Scheduling (Conditional)
 
 | Variable Name         | Description                                                                                  | Suggested Default |
 |----------------------|----------------------------------------------------------------------------------------------|-------------------|
