@@ -2,8 +2,6 @@
 
 ## Environment Variables Table
 
----
-
 ### 1. Training & Model Behavior
 
 | Variable Name           | Description                                                          | Suggested Default |
@@ -74,6 +72,7 @@
 | `INTENSITY_MEAN` | Global mean intensity value of all training data, used for normalization. | `38.90965`        |
 | `INTENSITY_STD`  | Global standard deviation of intensity, used for normalization.           | `45.17005`        |
 
+---
 ---
 
 # CubeNet
@@ -162,6 +161,7 @@
 | `INTENSITY_MEAN` | Global mean intensity for normalization (must be computed from dataset).     | `None`            |
 | `INTENSITY_STD`  | Global standard deviation for normalization (must be computed from dataset). | `None`            |
 
+---
 ---
 
 # Graph Neural Network
